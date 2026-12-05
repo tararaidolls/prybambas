@@ -1,8 +1,8 @@
 {
   "platform": "tpt",
   "source": "https://www.teacherspayteachers.com/store/prybambas-creative-lab",
-  "updated": "2026-11-21",
-  "count": 45,
+  "updated": "2026-12-05",
+  "count": 57,
   "items": [
     {
       "platform": "tpt",
@@ -37,6 +37,52 @@
       "format": "digital",
       "includedIn": "The Ultimate Spanish Verb Mastery Bundle (Parts 1-12) | 300 Verbs + Audio QRs",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/Spanish-Verbs-151-175-Part-7-Daily-Practice-Workbook-Audio-QR-AI-16189032-1794919162/original-16189032-1.jpg",
+      "status": "active"
+    },
+    {
+      "platform": "tpt",
+      "id": "15955042",
+      "title": "Complete English ESL Dictation Workbook (A1-B1) | QR Audio & Spanish Vocabulary",
+      "url": "https://www.teacherspayteachers.com/Product/Complete-English-ESL-Dictation-Workbook-A1-B1-QR-Audio-Spanish-Vocabulary-15955042",
+      "price": 9.99,
+      "currency": "USD",
+      "format": "digital",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Complete-English-ESL-Dictation-Workbook-A1-B1-QR-Audio-Spanish-Vocabulary-15955042-1795909377/original-15955042-1.jpg",
+      "status": "active"
+    },
+    {
+      "platform": "tpt",
+      "id": "15934729",
+      "title": "Complete French Listening & Dictation Workbook (A1-B1) | QR Code Audio",
+      "url": "https://www.teacherspayteachers.com/Product/Complete-French-Listening-Dictation-Workbook-A1-B1-QR-Code-Audio-15934729",
+      "price": 9.99,
+      "currency": "USD",
+      "format": "digital",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Complete-French-Listening-Dictation-Workbook-A1-B1-QR-Code-Audio-15934729-1795909317/original-15934729-1.jpg",
+      "status": "active"
+    },
+    {
+      "platform": "tpt",
+      "id": "17369572",
+      "title": "Complete Spanish Dictation & Listening Comprehension BUNDLE | QR Code Audio",
+      "url": "https://www.teacherspayteachers.com/Product/Complete-Spanish-Dictation-Listening-Comprehension-BUNDLE-QR-Code-Audio-17369572",
+      "price": 9,
+      "originalPrice": 12,
+      "currency": "USD",
+      "format": "bundle",
+      "bundleSize": 3,
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Complete-Spanish-Dictation-Listening-Comprehension-BUNDLE-QR-Code-Audio-17369572-1795909440/original-17369572-1.jpg",
+      "status": "active"
+    },
+    {
+      "platform": "tpt",
+      "id": "15934438",
+      "title": "Complete Spanish Listening & Dictation Workbook (A1-B1) | QR Code Audio",
+      "url": "https://www.teacherspayteachers.com/Product/Complete-Spanish-Listening-Dictation-Workbook-A1-B1-QR-Code-Audio-15934438",
+      "price": 9.99,
+      "currency": "USD",
+      "format": "digital",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Complete-Spanish-Listening-Dictation-Workbook-A1-B1-QR-Code-Audio-15934438-1795909368/original-15934438-1.jpg",
       "status": "active"
     },
     {
@@ -137,6 +183,28 @@
     },
     {
       "platform": "tpt",
+      "id": "15955011",
+      "title": "FREE English ESL Listening Practice | Dictation with QR Audio & Spanish Vocab",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-English-ESL-Listening-Practice-Dictation-with-QR-Audio-Spanish-Vocab-15955011",
+      "price": 0,
+      "currency": "USD",
+      "format": "digital",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-English-ESL-Listening-Practice-Dictation-with-QR-Audio-Spanish-Vocab-15955011-1795909335/original-15955011-1.jpg",
+      "status": "active"
+    },
+    {
+      "platform": "tpt",
+      "id": "15934646",
+      "title": "FREE French Listening Practice | Dictation Exercise with QR Code Audio A1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-French-Listening-Practice-Dictation-Exercise-with-QR-Code-Audio-A1-15934646",
+      "price": 0,
+      "currency": "USD",
+      "format": "digital",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-French-Listening-Practice-Dictation-Exercise-with-QR-Code-Audio-A1-15934646-1795909295/original-15934646-1.jpg",
+      "status": "active"
+    },
+    {
+      "platform": "tpt",
       "id": "17250965",
       "title": "FREE Public Speaking & Humor Writing Lesson | Stand-Up Comedy Unit Sample (Grade",
       "url": "https://www.teacherspayteachers.com/Product/FREE-Public-Speaking-Humor-Writing-Lesson-Stand-Up-Comedy-Unit-Sample-Grade-17250965",
@@ -149,6 +217,17 @@
     },
     {
       "platform": "tpt",
+      "id": "15933866",
+      "title": "FREE Spanish Listening Practice | Dictation Exercise with QR Code Audio A1",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-Spanish-Listening-Practice-Dictation-Exercise-with-QR-Code-Audio-A1-15933866",
+      "price": 0,
+      "currency": "USD",
+      "format": "digital",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Spanish-Listening-Practice-Dictation-Exercise-with-QR-Code-Audio-A1-15933866-1795909306/original-15933866-1.jpg",
+      "status": "active"
+    },
+    {
+      "platform": "tpt",
       "id": "16173944",
       "title": "FREE Spanish Verb Workbook Sample | 12 Days | Audio QR Codes & AI | Beginners",
       "url": "https://www.teacherspayteachers.com/Product/FREE-Spanish-Verb-Workbook-Sample-12-Days-Audio-QR-Codes-AI-Beginners-16173944",
@@ -156,6 +235,17 @@
       "currency": "USD",
       "format": "digital",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-Spanish-Verb-Workbook-Sample-10-Days-Audio-QR-Codes-AI-Beginners-16173944-1794919090/original-16173944-1.jpg",
+      "status": "active"
+    },
+    {
+      "platform": "tpt",
+      "id": "16219959",
+      "title": "FREE What If Questions | Critical Thinking Cards & Morning Meeting Prompts",
+      "url": "https://www.teacherspayteachers.com/Product/FREE-What-If-Questions-Critical-Thinking-Cards-Morning-Meeting-Prompts-16219959",
+      "price": 0,
+      "currency": "USD",
+      "format": "digital",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/FREE-What-If-Questions-Critical-Thinking-Cards-Morning-Meeting-Prompts-16219959-1795909397/original-16219959-1.jpg",
       "status": "active"
     },
     {
@@ -343,6 +433,17 @@
     },
     {
       "platform": "tpt",
+      "id": "15955088",
+      "title": "Morning Meeting Conversation Starters & Writing Prompts | Logic Game Brain Break",
+      "url": "https://www.teacherspayteachers.com/Product/Morning-Meeting-Conversation-Starters-Writing-Prompts-Logic-Game-Brain-Break-15955088",
+      "price": 4.5,
+      "currency": "USD",
+      "format": "digital",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/What-If-Critical-Thinking-Game-Morning-Meeting-Questions-Writing-Prompts-15955088-1795909351/original-15955088-1.jpg",
+      "status": "active"
+    },
+    {
+      "platform": "tpt",
       "id": "17251380",
       "title": "Public Speaking & Humor Unit Week 1: Mining for Material | Creative Observation",
       "url": "https://www.teacherspayteachers.com/Product/Public-Speaking-Humor-Unit-Week-1-Mining-for-Material-Creative-Observation-17251380",
@@ -410,6 +511,42 @@
       "format": "digital",
       "includedIn": "The Ultimate Spanish Verb Mastery Bundle (Parts 1-12) | 300 Verbs + Audio QRs",
       "image": "https://ecdn.teacherspayteachers.com/thumbitem/Spanish-Verbs-251-275-Part-11-Daily-Practice-Workbook-Audio-QR-AI-16193027-1794919203/original-16193027-1.jpg",
+      "status": "active"
+    },
+    {
+      "platform": "tpt",
+      "id": "17369368",
+      "title": "Spanish Dictation Exercises with QR Code Audio | Part 1: Beginner (A1)",
+      "url": "https://www.teacherspayteachers.com/Product/Spanish-Dictation-Exercises-with-QR-Code-Audio-Part-1-Beginner-A1-17369368",
+      "price": 4,
+      "currency": "USD",
+      "format": "digital",
+      "includedIn": "Complete Spanish Dictation & Listening Comprehension BUNDLE | QR Code Audio",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Spanish-Dictation-Exercises-with-QR-Code-Audio-Part-1-Beginner-A1--17369368-1795909428/original-17369368-1.jpg",
+      "status": "active"
+    },
+    {
+      "platform": "tpt",
+      "id": "17369449",
+      "title": "Spanish Dictation Exercises with QR Code Audio | Part 2: Intermediate(A2)",
+      "url": "https://www.teacherspayteachers.com/Product/Spanish-Dictation-Exercises-with-QR-Code-Audio-Part-2-IntermediateA2-17369449",
+      "price": 4,
+      "currency": "USD",
+      "format": "digital",
+      "includedIn": "Complete Spanish Dictation & Listening Comprehension BUNDLE | QR Code Audio",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Spanish-Dictation-Exercises-with-QR-Code-Audio-Part-2-Intermediate-A2--17369449-1795909451/original-17369449-1.jpg",
+      "status": "active"
+    },
+    {
+      "platform": "tpt",
+      "id": "17369482",
+      "title": "Spanish Dictation Exercises with QR Code Audio | Part 3: Intermediate(B1)",
+      "url": "https://www.teacherspayteachers.com/Product/Spanish-Dictation-Exercises-with-QR-Code-Audio-Part-3-IntermediateB1-17369482",
+      "price": 4,
+      "currency": "USD",
+      "format": "digital",
+      "includedIn": "Complete Spanish Dictation & Listening Comprehension BUNDLE | QR Code Audio",
+      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Spanish-Dictation-Exercises-with-QR-Code-Audio-Part-3-Intermediate-B1--17369482-1795909461/original-17369482-1.jpg",
       "status": "active"
     },
     {
