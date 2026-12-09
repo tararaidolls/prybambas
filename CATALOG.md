@@ -1,18 +1,18 @@
 # Каталог Prybambas
 
-Дані магазинів станом на 2026-11-21. Згенеровано командою `npm run catalog`. Не редагуй вручну: зміни вносяться в `content/products/*/product.yml`, а дані магазинів оновлює `npm run shops`.
+Дані магазинів станом на 2026-12-08. Згенеровано командою `npm run catalog`. Не редагуй вручну: зміни вносяться в `content/products/*/product.yml`, а дані магазинів оновлює `npm run shops`.
 
 ## Магазини
 
 | Платформа | Оголошень | Знімок | Джерело |
 |---|---:|---|---|
-| Amazon | 21 | 2026-11-21 | збережені сторінки |
-| TpT | 45 | 2026-11-21 | https://www.teacherspayteachers.com/store/prybambas-creative-lab |
+| Amazon | 21 | 2026-12-08 | https://www.amazon.com/stores/Maryna-Skliar/author/B0GVRB7TL5 |
+| TpT | 57 | 2026-12-08 | https://www.teacherspayteachers.com/store/prybambas-creative-lab |
 | Etsy | 60 | 2026-11-21 | CSV з кабінету Etsy |
 | Prom.ua | 10 | 2026-11-20 | https://prybambas.prom.ua/ua/ |
 | Gumroad | — | немає | — |
 
-**28** товарів · **136** оголошень у каталозі · **0** не прив'язаних · **0** критичних проблем
+**28** товарів · **151** оголошень у каталозі · **0** не прив'язаних · **3** критичних проблем
 
 ## Товар × платформа
 
@@ -21,13 +21,13 @@
 | Товар | Серія | Amazon | TpT | Etsy | Prom.ua | Gumroad | сайт |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 | Telescope Safari | explorers | 2 (en) | — | — | — | — | ✓ |
-| Microscope Safari | explorers | 4 (en, de) | — | 2 (en, de) | 1 (uk) | — | ✓ |
+| Microscope Safari | explorers | 6 (en, de, uk, es) | — | 2 (en, de) | 1 (uk) | — | ✓ |
 | Sneeze Detective | family-tools | — | — | 1 (en) | — | — | ✓ |
 | Gentle Parenting Quick Guide | family-tools | — | — | 1 (en) | — | — | ✓ |
-| One Verb a Day | language-games | 6 (en, fr, de, he, ro, es) | 33 (es, fr, he) | 1 (de) | 6 (en, fr, de, he, ro, es) | — | ✓ |
+| One Verb a Day | language-games | 6 ⚠2 (en, fr, de, he, ro, es) | 33 (es, fr, he) | 1 (de) | 6 (en, fr, de, he, ro, es) | — | ✓ |
 | Verb Oracle · _скоро_ | language-games | — | — | — | — | — | ✓ |
 | Magic This · _скоро_ | language-games | — | — | — | — | — | ✓ |
-| Listen & Write Dictation Workbooks | language-games | 2 (fr, pt) | — | 17 (de, it, fr, pt, pl, es, uk, ro) | — | — | ✓ |
+| Listen & Write Dictation Workbooks | language-games | 3 ⚠1 (fr, pt, uk) | 10 (en, fr, es) | 17 (de, it, fr, pt, pl, es, uk, ro) | — | — | ✓ |
 | Read Hebrew by Roots | language-games | — | 1 (he) | 1 (he) | — | — | ✓ |
 | One Verb a Day for Seniors | language-games | — | — | 3 (en, es) | — | — | ✓ |
 | Read Chinese: AI & Tech | language-games | — | — | 1 (zh) | — | — | ✓ |
@@ -43,13 +43,19 @@
 | Dental Waiting Room Game Poster | soft-skills | — | — | 1 (en) | — | — | ✓ |
 | Kids Emotion Cards | soft-skills | — | — | 1 (en) | — | — | ✓ |
 | Soft Skills Posters | soft-skills | — | — | 9 (en) | — | — | ✓ |
-| What If? Book | thinking | 2 (en) | — | — | — | — | ✓ |
+| What If? Book | thinking | 2 (en) | 2 (en) | — | — | — | ✓ |
 | Think Like an Inventor | thinking | 1 (en) | — | 4 (en) | 1 (uk) | — | ✓ |
 | Mission Possible | thinking | 2 (en) | 4 (en) | 1 (en) | 1 (uk) | — | ✓ |
 | Outsmart! | thinking | — | — | 1 (en) | 1 (uk) | — | ✓ |
 | SCAMPER Creative Thinking Workbook | thinking | — | — | 1 (en) | — | — | ✓ |
 
 ## Потребує уваги
+
+### Критично (3)
+
+- **one-verb-a-day** · Amazon B0GXKTBJSM: оголошення немає в магазині (знімок від 2026-12-08). Зняте з продажу або змінився номер?
+- **one-verb-a-day** · Amazon B0GXR8CBFV: оголошення немає в магазині (знімок від 2026-12-08). Зняте з продажу або змінився номер?
+- **dictation-workbook** · Amazon B0GWRP2KH3: оголошення немає в магазині (знімок від 2026-12-08). Зняте з продажу або змінився номер?
 
 ### Варто виправити (1)
 
@@ -86,6 +92,8 @@
 | [Amazon](https://www.amazon.com/dp/B0HN4MT853) | en | Kindle | kindle | $3.99 | active | Microscope Safari: A Science Adventure Workbook: 25 Hands-On Microscope Missions for Cur… |
 | [Amazon](https://www.amazon.com/dp/B0HG65FZX2) | de | Mikroskop-Safari · Taschenbuch | paperback | $9.99 | active | Mikroskop-Safari: Dein geführtes Abenteuer in der unsichtbaren Welt (German Edition) |
 | [Amazon](https://www.amazon.com/dp/B0HN7PN4BP) | de | Mikroskop-Safari · Kindle | kindle | $3.99 | active | Mikroskop-Safari: Dein geführtes Abenteuer in der unsichtbaren Welt (German Edition) |
+| [Amazon](https://www.amazon.com/dp/B0HN27RH9L) | uk | Зошит наукових пригод · папір | paperback | $9 | active | Microscope Safari Зошит Наукових Пригод: 25 Місій Під Мікроскопом для Дітей (Ukrainian E… |
+| [Amazon](https://www.amazon.com/dp/B0HNCMVT4G) | es | Cuaderno de misiones · paperback | paperback | $9.99 | active | Microscope Safari: Cuaderno de Misiones Científicas: 25 Experimentos de Microscopio para… |
 | [Prom.ua](https://prybambas.prom.ua/ua/p3247989226-microscope-safari-tetrad.html) | uk | Зошит-воркбук |  | 299 ₴ | preorder | Microscope Safari: зошит-воркбук з місіями для мікроскопа, 25 дослідів для дітей 6–12 ро… |
 | [Etsy](https://www.etsy.com/shop/Prybambas?search_query=Microscope%20Safari%20STEM%20Workbook) | en | PDF | pdf | $5.5 | active | Microscope Safari STEM Workbook, 25 Science Missions for Kids 6-12 (Digital Download) |
 | [Etsy](https://www.etsy.com/shop/Prybambas?search_query=Mikroskop-Safari%20MINT%20Abenteuerbuch%20f%C3%BCr%20Kinder%206-12) | de | Mikroskop-Safari · PDF | pdf | $5.5 | active | Mikroskop-Safari MINT Abenteuerbuch für Kinder 6-12, 25 Forschungsmissionen (PDF Download) |
@@ -113,8 +121,8 @@
 | Платформа | Мова | Варіант | Формат | Ціна | Статус | Назва на платформі |
 |---|---|---|---|---:|---|---|
 | [Amazon](https://www.amazon.com/dp/B0H3NXYCRG) | en | English · Vol. 1 | paperback | $12.99 | active | Learn English: One Verb a Day: Volume 1: Interactive English Verb Conjugation and Gramma… |
-| [Amazon](https://www.amazon.com/dp/B0GXKTBJSM) | fr | French · Vol. 1 Survival & Basics | paperback | $14.99 | active | ONE VERB A DAY: French Workbook: Volume 1: Survival & Basics (One Verb Per Day) |
-| [Amazon](https://www.amazon.com/dp/B0GXR8CBFV) | de | German · Vol. 1 Survival & Basics | paperback | $14.99 | active | ONE VERB A DAY: German Workbook: Volume 1: Survival & Basics (One Verb Per Day) |
+| [Amazon](https://www.amazon.com/dp/B0GXKTBJSM) | fr | French · Vol. 1 Survival & Basics | paperback | ? | missing |  |
+| [Amazon](https://www.amazon.com/dp/B0GXR8CBFV) | de | German · Vol. 1 Survival & Basics | paperback | ? | missing |  |
 | [Amazon](https://www.amazon.com/dp/B0HFMST5L2) | he | Hebrew · Vol. 1 Survival & Basics | paperback | $12.99 | active | ONE VERB A DAY: Hebrew Workbook: Volume 1: Survival & Basics (One Verb Per Day) |
 | [Amazon](https://www.amazon.com/dp/B0GWCH26YH) | ro | Romanian · Vol. 1 Survival & Basics | paperback | $12.99 | active | ONE VERB A DAY: Romanian Workbook: Volume 1: Survival & Basics (One Verb Per Day) |
 | [Amazon](https://www.amazon.com/dp/B0GYYLB916) | es | Spanish · Vol. 2 Daily Life & Routine | paperback | $12.99 | active | One Verb a Day: Spanish Workbook - Volume 2: Daily Life and Routine: Master 100 Essentia… |
@@ -165,8 +173,19 @@
 
 | Платформа | Мова | Варіант | Формат | Ціна | Статус | Назва на платформі |
 |---|---|---|---|---:|---|---|
-| [Amazon](https://www.amazon.com/dp/B0GWRP2KH3) | fr | French Dictation Workbook | paperback | $12.99 | active | French Dictation Workbook: The Complete Listen and Write Series: Master Listening, Spell… |
+| [Amazon](https://www.amazon.com/dp/B0GWRP2KH3) | fr | French Dictation Workbook | paperback | ? | missing |  |
 | [Amazon](https://www.amazon.com/dp/B0GWQ2GCVW) | pt | Portuguese Dictation Workbook | paperback | $12.99 | active | Portuguese Dictation Workbook: The Complete Listen and Write Series: Master Listening, S… |
+| [Amazon](https://www.amazon.com/dp/B0GWQ3CFVM) | uk | Ukrainian Dictation Workbook | paperback | $12.99 | active | Ukrainian Dictation Workbook: The Complete Listen and Write Series: Master Listening, Sp… |
+| [TpT](https://www.teacherspayteachers.com/Product/Complete-English-ESL-Dictation-Workbook-A1-B1-QR-Audio-Spanish-Vocabulary-15955042) | en | English ESL · complete A1–B1 | digital | $9.99 | active | Complete English ESL Dictation Workbook (A1-B1) · QR Audio & Spanish Vocabulary |
+| [TpT](https://www.teacherspayteachers.com/Product/Complete-French-Listening-Dictation-Workbook-A1-B1-QR-Code-Audio-15934729) | fr | French · complete A1–B1 | digital | $9.99 | active | Complete French Listening & Dictation Workbook (A1-B1) · QR Code Audio |
+| [TpT](https://www.teacherspayteachers.com/Product/Complete-Spanish-Listening-Dictation-Workbook-A1-B1-QR-Code-Audio-15934438) | es | Spanish · complete A1–B1 | digital | $9.99 | active | Complete Spanish Listening & Dictation Workbook (A1-B1) · QR Code Audio |
+| [TpT](https://www.teacherspayteachers.com/Product/Complete-Spanish-Dictation-Listening-Comprehension-BUNDLE-QR-Code-Audio-17369572) | es | Spanish · bundle, parts 1–3 | bundle | $9 ~~$12~~ | active | Complete Spanish Dictation & Listening Comprehension BUNDLE · QR Code Audio |
+| [TpT](https://www.teacherspayteachers.com/Product/Spanish-Dictation-Exercises-with-QR-Code-Audio-Part-1-Beginner-A1-17369368) | es | Spanish · Part 1 A1 | digital | $4 | active | Spanish Dictation Exercises with QR Code Audio · Part 1: Beginner (A1) |
+| [TpT](https://www.teacherspayteachers.com/Product/Spanish-Dictation-Exercises-with-QR-Code-Audio-Part-2-IntermediateA2-17369449) | es | Spanish · Part 2 A2 | digital | $4 | active | Spanish Dictation Exercises with QR Code Audio · Part 2: Intermediate(A2) |
+| [TpT](https://www.teacherspayteachers.com/Product/Spanish-Dictation-Exercises-with-QR-Code-Audio-Part-3-IntermediateB1-17369482) | es | Spanish · Part 3 B1 | digital | $4 | active | Spanish Dictation Exercises with QR Code Audio · Part 3: Intermediate(B1) |
+| [TpT](https://www.teacherspayteachers.com/Product/FREE-English-ESL-Listening-Practice-Dictation-with-QR-Audio-Spanish-Vocab-15955011) | en | English ESL · free sample | digital | free | active | FREE English ESL Listening Practice · Dictation with QR Audio & Spanish Vocab |
+| [TpT](https://www.teacherspayteachers.com/Product/FREE-French-Listening-Practice-Dictation-Exercise-with-QR-Code-Audio-A1-15934646) | fr | French · free sample A1 | digital | free | active | FREE French Listening Practice · Dictation Exercise with QR Code Audio A1 |
+| [TpT](https://www.teacherspayteachers.com/Product/FREE-Spanish-Listening-Practice-Dictation-Exercise-with-QR-Code-Audio-A1-15933866) | es | Spanish · free sample A1 | digital | free | active | FREE Spanish Listening Practice · Dictation Exercise with QR Code Audio A1 |
 | [Etsy](https://www.etsy.com/shop/Prybambas?search_query=German%20A1%20Diktat%20Workbook) | de | German A1 | pdf | $3.99 | active | German A1 Diktat Workbook, Listening & Spelling Practice (PDF Download) |
 | [Etsy](https://www.etsy.com/shop/Prybambas?search_query=German%20Dictation%20Exercises%20A1%20Workbook) | de | German A1 · 2nd listing | pdf | $3.99 | active | German Dictation Exercises A1 Workbook, Beginner Language Learning (PDF) |
 | [Etsy](https://www.etsy.com/shop/Prybambas?search_query=German%20Language%20Practice) | de | German A2 | pdf | $3.99 | active | German Language Practice · Beginner A2 Dictation Workbook · QR Code Audio Worksheets · L… |
@@ -332,6 +351,8 @@
 |---|---|---|---|---:|---|---|
 | [Amazon](https://www.amazon.com/dp/B0GW3S7FLK) | en | Paperback · 60 questions & bonus activities | paperback | $8.99 | active | THE WHAT IF? GAME: A Logical Chain Game for Kids: 60 Fun Questions & Bonus Activities (W… |
 | [Amazon](https://www.amazon.com/dp/B0GNTWB4FF) | en | Kindle | kindle | $2.99 | active | THE WHAT IF? GAME: A Logical Chain Game for Kids: 60 Fun Questions (What If? Logical cha… |
+| [TpT](https://www.teacherspayteachers.com/Product/Morning-Meeting-Conversation-Starters-Writing-Prompts-Logic-Game-Brain-Break-15955088) | en | Morning meeting cards | digital | $4.5 | active | Morning Meeting Conversation Starters & Writing Prompts · Logic Game Brain Break |
+| [TpT](https://www.teacherspayteachers.com/Product/FREE-What-If-Questions-Critical-Thinking-Cards-Morning-Meeting-Prompts-16219959) | en | Free question cards | digital | free | active | FREE What If Questions · Critical Thinking Cards & Morning Meeting Prompts |
 
 ### Think Like an Inventor
 
