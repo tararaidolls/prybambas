@@ -1,18 +1,18 @@
 # Каталог Prybambas
 
-Дані магазинів станом на 2026-11-21. Згенеровано командою `npm run catalog`. Не редагуй вручну: зміни вносяться в `content/products/*/product.yml`, а дані магазинів оновлює `npm run shops`.
+Дані магазинів станом на 2026-12-11. Згенеровано командою `npm run catalog`. Не редагуй вручну: зміни вносяться в `content/products/*/product.yml`, а дані магазинів оновлює `npm run shops`.
 
 ## Магазини
 
 | Платформа | Оголошень | Знімок | Джерело |
 |---|---:|---|---|
-| Amazon | 21 | 2026-11-21 | збережені сторінки |
-| TpT | 45 | 2026-11-21 | https://www.teacherspayteachers.com/store/prybambas-creative-lab |
+| Amazon | 21 | 2026-12-11 | https://www.amazon.com/stores/Maryna-Skliar/author/B0GVRB7TL5 |
+| TpT | 57 | 2026-12-11 | https://www.teacherspayteachers.com/store/prybambas-creative-lab |
 | Etsy | 60 | 2026-11-21 | CSV з кабінету Etsy |
 | Prom.ua | 10 | 2026-11-20 | https://prybambas.prom.ua/ua/ |
 | Gumroad | — | немає | — |
 
-**28** товарів · **136** оголошень у каталозі · **0** не прив'язаних · **0** критичних проблем
+**28** товарів · **136** оголошень у каталозі · **15** не прив'язаних · **3** критичних проблем
 
 ## Товар × платформа
 
@@ -24,10 +24,10 @@
 | Microscope Safari | explorers | 4 (en, de) | — | 2 (en, de) | 1 (uk) | — | ✓ |
 | Sneeze Detective | family-tools | — | — | 1 (en) | — | — | ✓ |
 | Gentle Parenting Quick Guide | family-tools | — | — | 1 (en) | — | — | ✓ |
-| One Verb a Day | language-games | 6 (en, fr, de, he, ro, es) | 33 (es, fr, he) | 1 (de) | 6 (en, fr, de, he, ro, es) | — | ✓ |
+| One Verb a Day | language-games | 6 ⚠2 (en, fr, de, he, ro, es) | 33 (es, fr, he) | 1 (de) | 6 (en, fr, de, he, ro, es) | — | ✓ |
 | Verb Oracle · _скоро_ | language-games | — | — | — | — | — | ✓ |
 | Magic This · _скоро_ | language-games | — | — | — | — | — | ✓ |
-| Listen & Write Dictation Workbooks | language-games | 2 (fr, pt) | — | 17 (de, it, fr, pt, pl, es, uk, ro) | — | — | ✓ |
+| Listen & Write Dictation Workbooks | language-games | 2 ⚠1 (fr, pt) | — | 17 (de, it, fr, pt, pl, es, uk, ro) | — | — | ✓ |
 | Read Hebrew by Roots | language-games | — | 1 (he) | 1 (he) | — | — | ✓ |
 | One Verb a Day for Seniors | language-games | — | — | 3 (en, es) | — | — | ✓ |
 | Read Chinese: AI & Tech | language-games | — | — | 1 (zh) | — | — | ✓ |
@@ -51,9 +51,30 @@
 
 ## Потребує уваги
 
-### Варто виправити (1)
+### Критично (3)
+
+- **one-verb-a-day** · Amazon B0GXKTBJSM: оголошення немає в магазині (знімок від 2026-12-11). Зняте з продажу або змінився номер?
+- **one-verb-a-day** · Amazon B0GXR8CBFV: оголошення немає в магазині (знімок від 2026-12-11). Зняте з продажу або змінився номер?
+- **dictation-workbook** · Amazon B0GWRP2KH3: оголошення немає в магазині (знімок від 2026-12-11). Зняте з продажу або змінився номер?
+
+### Варто виправити (16)
 
 - **dictation-workbook** · Etsy «German Dictation Exercises A1 Workbook, Beginner Language Learning (PDF)»: те саме головне фото, що й в іншого оголошення — можливий дубль
+- Amazon B0HN27RH9L «Microscope Safari Зошит Наукових Пригод: 25 Місій Під Мікроскопом для Дітей (Ukrainian Edition)» не прив'язане до товару в каталозі
+- Amazon B0HNCMVT4G «Microscope Safari: Cuaderno de Misiones Científicas: 25 Experimentos de Microscopio para Niños de 6 a 12 Años (Spanish Edition)» не прив'язане до товару в каталозі
+- Amazon B0GWQ3CFVM «Ukrainian Dictation Workbook: The Complete Listen and Write Series: Master Listening, Spelling and Vocabulary» не прив'язане до товару в каталозі
+- TpT 15955042 «Complete English ESL Dictation Workbook (A1-B1) | QR Audio & Spanish Vocabulary» не прив'язане до товару в каталозі
+- TpT 15934729 «Complete French Listening & Dictation Workbook (A1-B1) | QR Code Audio» не прив'язане до товару в каталозі
+- TpT 17369572 «Complete Spanish Dictation & Listening Comprehension BUNDLE | QR Code Audio» не прив'язане до товару в каталозі
+- TpT 15934438 «Complete Spanish Listening & Dictation Workbook (A1-B1) | QR Code Audio» не прив'язане до товару в каталозі
+- TpT 15955011 «FREE English ESL Listening Practice | Dictation with QR Audio & Spanish Vocab» не прив'язане до товару в каталозі
+- TpT 15934646 «FREE French Listening Practice | Dictation Exercise with QR Code Audio A1» не прив'язане до товару в каталозі
+- TpT 15933866 «FREE Spanish Listening Practice | Dictation Exercise with QR Code Audio A1» не прив'язане до товару в каталозі
+- TpT 16219959 «FREE What If Questions | Critical Thinking Cards & Morning Meeting Prompts» не прив'язане до товару в каталозі
+- TpT 15955088 «Morning Meeting Conversation Starters & Writing Prompts | Logic Game Brain Break» не прив'язане до товару в каталозі
+- TpT 17369368 «Spanish Dictation Exercises with QR Code Audio | Part 1: Beginner (A1)» не прив'язане до товару в каталозі
+- TpT 17369449 «Spanish Dictation Exercises with QR Code Audio | Part 2: Intermediate(A2)» не прив'язане до товару в каталозі
+- TpT 17369482 «Spanish Dictation Exercises with QR Code Audio | Part 3: Intermediate(B1)» не прив'язане до товару в каталозі
 
 ### До відома (7)
 
@@ -113,8 +134,8 @@
 | Платформа | Мова | Варіант | Формат | Ціна | Статус | Назва на платформі |
 |---|---|---|---|---:|---|---|
 | [Amazon](https://www.amazon.com/dp/B0H3NXYCRG) | en | English · Vol. 1 | paperback | $12.99 | active | Learn English: One Verb a Day: Volume 1: Interactive English Verb Conjugation and Gramma… |
-| [Amazon](https://www.amazon.com/dp/B0GXKTBJSM) | fr | French · Vol. 1 Survival & Basics | paperback | $14.99 | active | ONE VERB A DAY: French Workbook: Volume 1: Survival & Basics (One Verb Per Day) |
-| [Amazon](https://www.amazon.com/dp/B0GXR8CBFV) | de | German · Vol. 1 Survival & Basics | paperback | $14.99 | active | ONE VERB A DAY: German Workbook: Volume 1: Survival & Basics (One Verb Per Day) |
+| [Amazon](https://www.amazon.com/dp/B0GXKTBJSM) | fr | French · Vol. 1 Survival & Basics | paperback | ? | missing |  |
+| [Amazon](https://www.amazon.com/dp/B0GXR8CBFV) | de | German · Vol. 1 Survival & Basics | paperback | ? | missing |  |
 | [Amazon](https://www.amazon.com/dp/B0HFMST5L2) | he | Hebrew · Vol. 1 Survival & Basics | paperback | $12.99 | active | ONE VERB A DAY: Hebrew Workbook: Volume 1: Survival & Basics (One Verb Per Day) |
 | [Amazon](https://www.amazon.com/dp/B0GWCH26YH) | ro | Romanian · Vol. 1 Survival & Basics | paperback | $12.99 | active | ONE VERB A DAY: Romanian Workbook: Volume 1: Survival & Basics (One Verb Per Day) |
 | [Amazon](https://www.amazon.com/dp/B0GYYLB916) | es | Spanish · Vol. 2 Daily Life & Routine | paperback | $12.99 | active | One Verb a Day: Spanish Workbook - Volume 2: Daily Life and Routine: Master 100 Essentia… |
@@ -165,7 +186,7 @@
 
 | Платформа | Мова | Варіант | Формат | Ціна | Статус | Назва на платформі |
 |---|---|---|---|---:|---|---|
-| [Amazon](https://www.amazon.com/dp/B0GWRP2KH3) | fr | French Dictation Workbook | paperback | $12.99 | active | French Dictation Workbook: The Complete Listen and Write Series: Master Listening, Spell… |
+| [Amazon](https://www.amazon.com/dp/B0GWRP2KH3) | fr | French Dictation Workbook | paperback | ? | missing |  |
 | [Amazon](https://www.amazon.com/dp/B0GWQ2GCVW) | pt | Portuguese Dictation Workbook | paperback | $12.99 | active | Portuguese Dictation Workbook: The Complete Listen and Write Series: Master Listening, S… |
 | [Etsy](https://www.etsy.com/shop/Prybambas?search_query=German%20A1%20Diktat%20Workbook) | de | German A1 | pdf | $3.99 | active | German A1 Diktat Workbook, Listening & Spelling Practice (PDF Download) |
 | [Etsy](https://www.etsy.com/shop/Prybambas?search_query=German%20Dictation%20Exercises%20A1%20Workbook) | de | German A1 · 2nd listing | pdf | $3.99 | active | German Dictation Exercises A1 Workbook, Beginner Language Learning (PDF) |
