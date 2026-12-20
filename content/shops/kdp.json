@@ -1,7 +1,7 @@
 {
   "platform": "kdp",
-  "source": "збережені сторінки",
-  "updated": "2026-11-21",
+  "source": "https://www.amazon.com/stores/Maryna-Skliar/author/B0GVRB7TL5",
+  "updated": "2026-12-08",
   "count": 21,
   "items": [
     {
@@ -17,17 +17,6 @@
     },
     {
       "platform": "kdp",
-      "id": "B0GWRP2KH3",
-      "title": "French Dictation Workbook: The Complete Listen and Write Series: Master Listening, Spelling and Vocabulary",
-      "url": "https://www.amazon.com/dp/B0GWRP2KH3",
-      "price": 12.99,
-      "currency": "USD",
-      "format": "paperback",
-      "image": "https://m.media-amazon.com/images/I/61w+Q4Ew1fL.jpg",
-      "status": "active"
-    },
-    {
-      "platform": "kdp",
       "id": "B0H3NXYCRG",
       "title": "Learn English: One Verb a Day: Volume 1: Interactive English Verb Conjugation and Grammar Workbook with Audio (One Verb Per Day)",
       "url": "https://www.amazon.com/dp/B0H3NXYCRG",
@@ -37,6 +26,17 @@
       "series": "One Verb Per Day",
       "seriesPosition": 11,
       "image": "https://m.media-amazon.com/images/I/51b67yyIGZL.jpg",
+      "status": "active"
+    },
+    {
+      "platform": "kdp",
+      "id": "B0HN27RH9L",
+      "title": "Microscope Safari Зошит Наукових Пригод: 25 Місій Під Мікроскопом для Дітей (Ukrainian Edition)",
+      "url": "https://www.amazon.com/dp/B0HN27RH9L",
+      "price": 9,
+      "currency": "USD",
+      "format": "paperback",
+      "image": "https://m.media-amazon.com/images/I/71RIM-TnRpL.jpg",
       "status": "active"
     },
     {
@@ -63,6 +63,17 @@
       "series": "Young Explorer Science Adventures",
       "seriesPosition": 1,
       "image": "https://m.media-amazon.com/images/I/71DWALAMcCL.jpg",
+      "status": "active"
+    },
+    {
+      "platform": "kdp",
+      "id": "B0HNCMVT4G",
+      "title": "Microscope Safari: Cuaderno de Misiones Científicas: 25 Experimentos de Microscopio para Niños de 6 a 12 Años (Spanish Edition)",
+      "url": "https://www.amazon.com/dp/B0HNCMVT4G",
+      "price": 9.99,
+      "currency": "USD",
+      "format": "paperback",
+      "image": "https://m.media-amazon.com/images/I/71Zw2r8YbsL.jpg",
       "status": "active"
     },
     {
@@ -111,32 +122,6 @@
       "series": "Think Like an Inventor | Challenges for Creative Kids",
       "seriesPosition": 3,
       "image": "https://m.media-amazon.com/images/I/71QX88FEuNL.jpg",
-      "status": "active"
-    },
-    {
-      "platform": "kdp",
-      "id": "B0GXKTBJSM",
-      "title": "ONE VERB A DAY: French Workbook: Volume 1: Survival & Basics (One Verb Per Day)",
-      "url": "https://www.amazon.com/dp/B0GXKTBJSM",
-      "price": 14.99,
-      "currency": "USD",
-      "format": "paperback",
-      "series": "One Verb Per Day",
-      "seriesPosition": 3,
-      "image": "https://m.media-amazon.com/images/I/51-CuPwdVfL.jpg",
-      "status": "active"
-    },
-    {
-      "platform": "kdp",
-      "id": "B0GXR8CBFV",
-      "title": "ONE VERB A DAY: German Workbook: Volume 1: Survival & Basics (One Verb Per Day)",
-      "url": "https://www.amazon.com/dp/B0GXR8CBFV",
-      "price": 14.99,
-      "currency": "USD",
-      "format": "paperback",
-      "series": "One Verb Per Day",
-      "seriesPosition": 4,
-      "image": "https://m.media-amazon.com/images/I/511WoYteTrL.jpg",
       "status": "active"
     },
     {
@@ -259,6 +244,17 @@
       "series": "Think Like an Inventor | Challenges for Creative Kids",
       "seriesPosition": 1,
       "image": "https://m.media-amazon.com/images/I/71unCyIgftL.jpg",
+      "status": "active"
+    },
+    {
+      "platform": "kdp",
+      "id": "B0GWQ3CFVM",
+      "title": "Ukrainian Dictation Workbook: The Complete Listen and Write Series: Master Listening, Spelling and Vocabulary",
+      "url": "https://www.amazon.com/dp/B0GWQ3CFVM",
+      "price": 12.99,
+      "currency": "USD",
+      "format": "paperback",
+      "image": "https://m.media-amazon.com/images/I/61v9VJzoWuL.jpg",
       "status": "active"
     }
   ]
