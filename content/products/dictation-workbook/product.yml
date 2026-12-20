@@ -13,6 +13,17 @@ images: [preview-1.jpg, preview-2.jpg]
 listings:
   - { platform: kdp, id: B0GWRP2KH3, lang: fr, variant: "French Dictation Workbook", format: paperback }
   - { platform: kdp, id: B0GWQ2GCVW, lang: pt, variant: "Portuguese Dictation Workbook", format: paperback }
+  - { platform: kdp, id: B0GWQ3CFVM, lang: uk, variant: "Ukrainian Dictation Workbook", format: paperback }
+  - { platform: tpt, id: "15955042", lang: en, variant: "English ESL · complete A1–B1", format: digital }
+  - { platform: tpt, id: "15934729", lang: fr, variant: "French · complete A1–B1", format: digital }
+  - { platform: tpt, id: "15934438", lang: es, variant: "Spanish · complete A1–B1", format: digital }
+  - { platform: tpt, id: "17369572", lang: es, variant: "Spanish · bundle, parts 1–3", format: bundle }
+  - { platform: tpt, id: "17369368", lang: es, variant: "Spanish · Part 1 A1", format: digital }
+  - { platform: tpt, id: "17369449", lang: es, variant: "Spanish · Part 2 A2", format: digital }
+  - { platform: tpt, id: "17369482", lang: es, variant: "Spanish · Part 3 B1", format: digital }
+  - { platform: tpt, id: "15955011", lang: en, variant: "English ESL · free sample", format: digital }
+  - { platform: tpt, id: "15934646", lang: fr, variant: "French · free sample A1", format: digital }
+  - { platform: tpt, id: "15933866", lang: es, variant: "Spanish · free sample A1", format: digital }
   - { platform: etsy, id: "img7832359866", lang: de, variant: "German A1", format: pdf }
   - { platform: etsy, id: "img7832359866-2", lang: de, variant: "German A1 · 2nd listing", format: pdf }
   - { platform: etsy, id: "img7891345961", lang: de, variant: "German A2", format: pdf }

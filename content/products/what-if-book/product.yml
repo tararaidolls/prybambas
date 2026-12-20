@@ -14,3 +14,5 @@ images: [preview-1.jpg]
 listings:
   - { platform: kdp, id: B0GW3S7FLK, lang: en, variant: "Paperback · 60 questions & bonus activities", format: paperback }
   - { platform: kdp, id: B0GNTWB4FF, lang: en, variant: "Kindle", format: kindle }
+  - { platform: tpt, id: "15955088", lang: en, variant: "Morning meeting cards", format: digital }
+  - { platform: tpt, id: "16219959", lang: en, variant: "Free question cards", format: digital }
