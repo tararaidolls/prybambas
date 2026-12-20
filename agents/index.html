@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Secret Agent Codes · Mission Control</title><meta name="robots" content="noindex,nofollow"><link rel="canonical" href="https://prybambas.com/en/agents/">
+<style>
+:root{--g:#12906b;--o:#f26b1d;--y:#ffc83d;--n:#1b1f3b;--b:#3a5bd9}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#10162f;color:#fff;min-height:100vh}
+.w{max-width:720px;margin:0 auto;padding:18px 16px 60px}
+h1{font-size:30px;margin:8px 0 2px}.sub{color:#4dffa0;font-family:ui-monospace,Menlo,monospace;font-weight:700;font-size:13px;letter-spacing:.5px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}.rank{background:#fff;color:var(--n);border-radius:20px;padding:5px 12px;font-weight:800;font-size:13px;white-space:nowrap}
+.card{background:#1b2347;border:2px solid #2d3a7a;border-radius:16px;padding:14px 16px;margin-top:14px}
+.card.open{border-color:var(--y)} .card h2{margin:0 0 4px;font-size:18px}
+input{font:700 22px ui-monospace,Menlo,monospace;letter-spacing:6px;text-transform:uppercase;width:100%;max-width:230px;padding:8px 10px;border-radius:10px;border:2px solid #4dffa0;background:#0b1024;color:#4dffa0}
+button{font:800 15px system-ui;background:var(--y);color:var(--n);border:0;border-radius:12px;padding:10px 16px;cursor:pointer;margin-left:6px}
+button.s{background:#4dffa0;margin-left:0}.err{color:#ff8a8a;font-size:13px;min-height:18px;margin-top:4px}
+.story{background:#fff4cc;color:var(--n);border-radius:12px;padding:12px 14px;margin-top:10px;line-height:1.5;font-size:16px}
+.badge{font-size:44px}.row{display:flex;gap:10px;align-items:center}.mono{font-family:ui-monospace,Menlo,monospace}
+.snd{background:#0b1024;border-radius:12px;padding:12px;margin-top:10px}.snd input{letter-spacing:3px;font-size:18px;max-width:100%;width:150px}
+.cert{display:none;background:#fff;color:var(--n);border:6px double var(--g);border-radius:18px;padding:26px;margin-top:16px;text-align:center}
+.cert h2{font-size:34px;margin:6px 0}.cert .n{font-size:26px;font-weight:800;border-bottom:2px solid var(--n);display:inline-block;min-width:240px;padding:4px 10px;margin:8px 0}
+small{color:#aab4e6}@media print{body{background:#fff}.w>*:not(#certwrap){display:none}#certwrap>.card{border:0;background:#fff}#cbox>*:not(.cert){display:none}.cert{display:block!important}}
+</style></head><body><div class="w">
+<p style="margin:0 0 6px"><a href="https://prybambas.com/" style="color:#aab4e6;font-size:13px;text-decoration:none">← prybambas.com</a></p><div class="top"><div><div class="sub">SECRET AGENT CODES · MISSION CONTROL</div><h1>Welcome, Agent! 🕵️</h1></div><div class="rank" id="rank">🔰 Recruit</div></div>
+<p>Enter the 6-letter <b>checkpoint code</b> from your book to unlock each Case File. Ask a grown-up to sit with you. We never ask for your name, address or anything private.</p>
+<div id="cards"></div>
+<div id="certwrap"><div class="card" id="cbox" style="display:none"><h2>🏆 Master Code Breaker!</h2><p>You cracked all five checkpoints. Type an agent name to make your certificate:</p><input id="nm" maxlength="14" placeholder="NAME" style="letter-spacing:2px;font-size:18px"> <button class="s" onclick="mk()">Make it</button><div class="cert" id="cert"><div style="font-size:50px">🕵️</div><div class="mono" style="color:var(--g);font-weight:800">SECRET AGENT CODES</div><h2>CERTIFICATE</h2><div>proudly presented to</div><div class="n" id="cn"></div><div>for cracking all five checkpoints and finding Agent Fox.</div><div style="font-size:22px;margin-top:10px;font-weight:800;color:var(--g)">★ TOP SECRET AGENT ★</div><p style="font-size:12px">Press Print to save or print it.</p><button onclick="window.print()">Print</button></div></div></div>
+<p style="margin-top:24px"><small>Progress is saved only on this device. Mission Control is a bonus for the workbook; the book works without it.</small></p></div>
+<script>
+const H=["f874bd07d1169c62c44c65b84e1e48983b2b1948f70ffaa5daa2edb0db9940dc", "6204bb5a43a896451585227b37a395418032ab129cdd6a9ba99dce04024f426f", "b731729cc6b945359109d3e687b4560e2fad05a68c82d4597679302647ed255b", "5679af52ad7ebf14a47dcb95516e2ff3f336d3890775ab4cb7be43b5604a066b", "1be6985517d01e83273cbab49bd494685f35f887b4f77b9562ef60848195ec94"];
+const P=[
+{n:'Secret Signals',b:'📻',t:'Case File 1 · The Silent Radio',s:'The radio at HQ went quiet at midnight. Agent Fox, our best code-breaker, sent one last signal and vanished. All we have is a crumpled note with a picture of a windmill and a clock. Fox must be hiding somewhere quiet, and somewhere old.',a:{q:'Listen to the radio voice (number code). What is the secret word?',say:'eight. five. twelve. sixteen.',ans:'HELP',hint:'A is 1, B is 2...'}},
+{n:'Shift & Swap',b:'🔀',t:'Case File 2 · The Shifted Note',s:'A second message arrives, with every letter swapped. Cracked, it says: THE TRAIL STARTS NEAR WATER. Fox left footprints beside a river, close to a small wooden hut. Someone has been following Fox!',a:{q:'Listen. These letters use the Mirror Alphabet. What is the word?',say:'S. V. O. K.',ans:'HELP',hint:'A is Z, B is Y...'}},
+{n:'Hidden in Plain Sight',b:'🔍',t:'Case File 3 · The Silly Letter',s:'HQ finds a friendly letter in the mailbox. Its first letters spell WINDMILL. There is an old mill at the edge of town where the river turns. Fox is not far now. Beep, beep: more signals are coming!',a:{q:'Listen to the beeps (Morse code). What is the word?',morse:'SPY',ans:'SPY',hint:'S is three short beeps.'}},
+{n:'Radio Missions',b:'📡',t:'Case File 4 · The Password',s:'You reach the old mill gate. A voice calls: “Password?” You say BLUE MOON. A tiny voice answers: GREEN CHEESE. It is Fox! But Fox sounds worried: one last door is locked with a Double Lock.',a:{q:'Listen to the radio spelling. What is the word?',say:'Mike. Alpha. Papa.',ans:'MAP',hint:'Take the first letter of each word!'}},
+{n:'Code Breakers',b:'🏆',t:'Case File 5 · The Missing Agent',s:'Click! The Double Lock opens. Behind the door sits Agent Fox, safe and sound, with a flask of hot chocolate. “I knew you could do it,” says Fox. “You are not a recruit any more. You are a real code breaker!”',a:{q:'Last radio message from Fox. What is the code word?',say:'Echo. Alpha. Golf. Lima. Echo.',ans:'EAGLE',hint:'Take the first letter of each word!'}}];
+const RK=['🔰 Recruit','🎖️ Cadet','🕵️ Agent','⭐ Field Agent','🌟 Special Agent','🏆 Master Code Breaker'];
+let st=JSON.parse((()=>{try{return localStorage.getItem('sac')}catch(e){return null}})()||'[0,0,0,0,0]');
+const save=()=>{try{localStorage.setItem('sac',JSON.stringify(st))}catch(e){}};
+async function sha(x){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('saco26:'+x));return [...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join('')}
+function speak(t){try{const u=new SpeechSynthesisUtterance(t);u.rate=.7;u.lang='en-US';speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function beep(txt){const M={S:'...',P:'.--.',Y:'-.--'};const ctx=new (window.AudioContext||window.webkitAudioContext)();let t=ctx.currentTime+.1;
+ for(const ch of txt){for(const s of M[ch]){const d=s=='.'?.15:.45;const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=650;o.connect(g);g.connect(ctx.destination);g.gain.setValueAtTime(.2,t);o.start(t);o.stop(t+d);t+=d+.15}t+=.4}}
+function render(){const c=document.getElementById('cards');c.innerHTML='';
+ P.forEach((p,i)=>{const open=st[i];const d=document.createElement('div');d.className='card'+(open?' open':'');
+  if(!open){d.innerHTML=`<h2>🔒 Checkpoint ${i+1} · ${p.n}</h2><div>Enter your 6 gold letters (missions ${i*6+1}–${i*6+6}):</div><div style="margin-top:8px"><input id="i${i}" maxlength="6" autocomplete="off"><button onclick="tryc(${i})">Unlock</button></div><div class="err" id="e${i}"></div>`}
+  else{const a=p.a;d.innerHTML=`<div class="row"><div class="badge">${p.b}</div><div><h2>${p.t}</h2><small>Badge unlocked: ${p.n}</small></div></div><div class="story">${p.s}</div><div class="snd"><b>🔊 Radio puzzle</b><div style="margin:6px 0">${a.q}</div><button class="s" onclick="${a.morse?`beep('${a.morse}')`:`speak('${a.say}')`}">▶ Play</button> <input id="a${i}" placeholder="WORD"> <button onclick="chk(${i})">Check</button><div class="err" id="r${i}" style="color:#4dffa0"></div><small>Hint: ${a.hint}</small></div>`}
+  c.appendChild(d)});
+ const n=st.reduce((a,b)=>a+b,0);document.getElementById('rank').textContent=RK[n];document.getElementById('cbox').style.display=n==5?'block':'none'}
+async function tryc(i){const v=document.getElementById('i'+i).value.trim().toUpperCase();if((await sha(v))===H[i]){st[i]=1;save();render()}else document.getElementById('e'+i).textContent='Not quite. Check your six gold letters, in order.'}
+function chk(i){const v=document.getElementById('a'+i).value.trim().toUpperCase();document.getElementById('r'+i).textContent=v===P[i].a.ans?'✅ Roger! Correct!':'Try again, agent!'}
+function mk(){const v=document.getElementById('nm').value.trim()||'AGENT';document.getElementById('cn').textContent=v;document.getElementById('cert').style.display='block'}
+render();
+</script></body></html>
