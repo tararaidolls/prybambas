@@ -1,18 +1,18 @@
 # Каталог Prybambas
 
-Дані магазинів станом на 2026-12-08. Згенеровано командою `npm run catalog`. Не редагуй вручну: зміни вносяться в `content/products/*/product.yml`, а дані магазинів оновлює `npm run shops`.
+Дані магазинів станом на 2026-12-25. Згенеровано командою `npm run catalog`. Не редагуй вручну: зміни вносяться в `content/products/*/product.yml`, а дані магазинів оновлює `npm run shops`.
 
 ## Магазини
 
 | Платформа | Оголошень | Знімок | Джерело |
 |---|---:|---|---|
-| Amazon | 21 | 2026-12-08 | https://www.amazon.com/stores/Maryna-Skliar/author/B0GVRB7TL5 |
+| Amazon | 21 | 2026-12-25 | https://www.amazon.com/stores/Maryna-Skliar/author/B0GVRB7TL5 |
 | TpT | 57 | 2026-12-08 | https://www.teacherspayteachers.com/store/prybambas-creative-lab |
 | Etsy | 60 | 2026-11-21 | CSV з кабінету Etsy |
 | Prom.ua | 10 | 2026-11-20 | https://prybambas.prom.ua/ua/ |
 | Gumroad | — | немає | — |
 
-**28** товарів · **151** оголошень у каталозі · **0** не прив'язаних · **3** критичних проблем
+**28** товарів · **151** оголошень у каталозі · **1** не прив'язаних · **4** критичних проблем
 
 ## Товар × платформа
 
@@ -24,7 +24,7 @@
 | Microscope Safari | explorers | 6 (en, de, uk, es) | — | 2 (en, de) | 1 (uk) | — | ✓ |
 | Sneeze Detective | family-tools | — | — | 1 (en) | — | — | ✓ |
 | Gentle Parenting Quick Guide | family-tools | — | — | 1 (en) | — | — | ✓ |
-| One Verb a Day | language-games | 6 ⚠2 (en, fr, de, he, ro, es) | 33 (es, fr, he) | 1 (de) | 6 (en, fr, de, he, ro, es) | — | ✓ |
+| One Verb a Day | language-games | 6 ⚠3 (en, fr, de, he, ro, es) | 33 (es, fr, he) | 1 (de) | 6 (en, fr, de, he, ro, es) | — | ✓ |
 | Verb Oracle · _скоро_ | language-games | — | — | — | — | — | ✓ |
 | Magic This · _скоро_ | language-games | — | — | — | — | — | ✓ |
 | Listen & Write Dictation Workbooks | language-games | 3 ⚠1 (fr, pt, uk) | 10 (en, fr, es) | 17 (de, it, fr, pt, pl, es, uk, ro) | — | — | ✓ |
@@ -51,15 +51,17 @@
 
 ## Потребує уваги
 
-### Критично (3)
+### Критично (4)
 
-- **one-verb-a-day** · Amazon B0GXKTBJSM: оголошення немає в магазині (знімок від 2026-12-08). Зняте з продажу або змінився номер?
-- **one-verb-a-day** · Amazon B0GXR8CBFV: оголошення немає в магазині (знімок від 2026-12-08). Зняте з продажу або змінився номер?
-- **dictation-workbook** · Amazon B0GWRP2KH3: оголошення немає в магазині (знімок від 2026-12-08). Зняте з продажу або змінився номер?
+- **one-verb-a-day** · Amazon B0GXKTBJSM: оголошення немає в магазині (знімок від 2026-12-25). Зняте з продажу або змінився номер?
+- **one-verb-a-day** · Amazon B0GXR8CBFV: оголошення немає в магазині (знімок від 2026-12-25). Зняте з продажу або змінився номер?
+- **one-verb-a-day** · Amazon B0GYYLB916: оголошення немає в магазині (знімок від 2026-12-25). Зняте з продажу або змінився номер?
+- **dictation-workbook** · Amazon B0GWRP2KH3: оголошення немає в магазині (знімок від 2026-12-25). Зняте з продажу або змінився номер?
 
-### Варто виправити (1)
+### Варто виправити (2)
 
 - **dictation-workbook** · Etsy «German Dictation Exercises A1 Workbook, Beginner Language Learning (PDF)»: те саме головне фото, що й в іншого оголошення — можливий дубль
+- Amazon B0HQXTFBDV «Read Hebrew by Roots: A Hebrew Reading Workbook Without Vowels: Spot the 3-Letter Root, Peel Prefixes and Read Real Signs, Messages and Texts (with Audio)» не прив'язане до товару в каталозі
 
 ### До відома (7)
 
@@ -125,7 +127,7 @@
 | [Amazon](https://www.amazon.com/dp/B0GXR8CBFV) | de | German · Vol. 1 Survival & Basics | paperback | ? | missing |  |
 | [Amazon](https://www.amazon.com/dp/B0HFMST5L2) | he | Hebrew · Vol. 1 Survival & Basics | paperback | $12.99 | active | ONE VERB A DAY: Hebrew Workbook: Volume 1: Survival & Basics (One Verb Per Day) |
 | [Amazon](https://www.amazon.com/dp/B0GWCH26YH) | ro | Romanian · Vol. 1 Survival & Basics | paperback | $12.99 | active | ONE VERB A DAY: Romanian Workbook: Volume 1: Survival & Basics (One Verb Per Day) |
-| [Amazon](https://www.amazon.com/dp/B0GYYLB916) | es | Spanish · Vol. 2 Daily Life & Routine | paperback | $12.99 | active | One Verb a Day: Spanish Workbook - Volume 2: Daily Life and Routine: Master 100 Essentia… |
+| [Amazon](https://www.amazon.com/dp/B0GYYLB916) | es | Spanish · Vol. 2 Daily Life & Routine | paperback | ? | missing |  |
 | [TpT](https://www.teacherspayteachers.com/Product/The-Ultimate-Spanish-Verb-Mastery-Bundle-Parts-1-12-300-Verbs-Audio-QRs-16198493) | es | Spanish · Ultimate bundle, parts 1–12 | bundle | $24.99 ~~$36~~ | active | The Ultimate Spanish Verb Mastery Bundle (Parts 1-12) · 300 Verbs + Audio QRs |
 | [TpT](https://www.teacherspayteachers.com/Product/Spanish-One-Verb-a-Day-Foundation-Bundle-Parts-1-4-Top-100-Verbs-Audio-16198517) | es | Spanish · Foundation bundle, parts 1–4 | bundle | $8.99 ~~$12~~ | active | Spanish One Verb a Day - Foundation Bundle (Parts 1-4) · Top 100 Verbs + Audio |
 | [TpT](https://www.teacherspayteachers.com/Product/Spanish-One-Verb-a-Day-Fluency-Expansion-Bundle-Parts-5-8-Verbs-101-200-16198535) | es | Spanish · Fluency bundle, parts 5–8 | bundle | $8.99 ~~$12~~ | active | Spanish One Verb a Day - Fluency Expansion Bundle (Parts 5-8) · Verbs 101-200 |

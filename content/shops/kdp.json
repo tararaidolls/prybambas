@@ -1,7 +1,7 @@
 {
   "platform": "kdp",
   "source": "https://www.amazon.com/stores/Maryna-Skliar/author/B0GVRB7TL5",
-  "updated": "2026-12-08",
+  "updated": "2026-12-25",
   "count": 21,
   "items": [
     {
@@ -152,19 +152,6 @@
     },
     {
       "platform": "kdp",
-      "id": "B0GYYLB916",
-      "title": "One Verb a Day: Spanish Workbook - Volume 2: Daily Life and Routine: Master 100 Essential Verbs with Active Recall and Audio QR Codes (One Verb Per Day) (Spanish Edition)",
-      "url": "https://www.amazon.com/dp/B0GYYLB916",
-      "price": 12.99,
-      "currency": "USD",
-      "format": "paperback",
-      "series": "One Verb Per Day",
-      "seriesPosition": 5,
-      "image": "https://m.media-amazon.com/images/I/51cHx1OA4eL.jpg",
-      "status": "active"
-    },
-    {
-      "platform": "kdp",
       "id": "B0GWQ2GCVW",
       "title": "Portuguese Dictation Workbook: The Complete Listen and Write Series: Master Listening, Spelling and Vocabulary",
       "url": "https://www.amazon.com/dp/B0GWQ2GCVW",
@@ -172,6 +159,17 @@
       "currency": "USD",
       "format": "paperback",
       "image": "https://m.media-amazon.com/images/I/61ESekCftFL.jpg",
+      "status": "active"
+    },
+    {
+      "platform": "kdp",
+      "id": "B0HQXTFBDV",
+      "title": "Read Hebrew by Roots: A Hebrew Reading Workbook Without Vowels: Spot the 3-Letter Root, Peel Prefixes and Read Real Signs, Messages and Texts (with Audio)",
+      "url": "https://www.amazon.com/dp/B0HQXTFBDV",
+      "price": 9.99,
+      "currency": "USD",
+      "format": "paperback",
+      "image": "https://m.media-amazon.com/images/I/61H5ZJamovL.jpg",
       "status": "active"
     },
     {
